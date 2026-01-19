@@ -4,14 +4,10 @@ Este proyecto es un portfolio profesional diseñado para presentar de forma clar
 El objetivo principal del sistema es ofrecer un CV dinámico, fácil de mantener y totalmente desacoplado entre frontend, backend y base de datos. Esto permite actualizar información sin modificar el código del frontend, garantizando escalabilidad y mantenibilidad a largo plazo. Además, el proyecto sirve como demostración práctica de cómo diseño, estructuro y documento software real.
 
 El portfolio está construido con un stack moderno y eficiente:
-
-Astro para el frontend, priorizando rendimiento y una experiencia de usuario rápida.
-
-FastAPI como backend, ofreciendo una API robusta, tipada y altamente mantenible.
-
-MongoDB como base de datos NoSQL, ideal para un modelo flexible y orientado a documentos.
-
-Clean Architecture, asegurando separación de responsabilidades, independencia tecnológica y un dominio sólido.
+- Astro para el frontend, priorizando rendimiento y una experiencia de usuario rápida.
+- FastAPI como backend, ofreciendo una API robusta, tipada y altamente mantenible.
+- MongoDB como base de datos NoSQL, ideal para un modelo flexible y orientado a documentos.
+- Clean Architecture, asegurando separación de responsabilidades, independencia tecnológica y un dominio sólido.
 
 Puedes consultar la versión desplegada del portfolio aquí:
 Demo: [enlace a la demo]
